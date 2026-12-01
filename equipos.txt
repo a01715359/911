@@ -1,0 +1,22 @@
+Cardiac Arrest;ALS Ambulance, Defibrillator (AED), CPR Mechanical Compressor, Cardiac Medications
+Hemorrhage;ALS Ambulance, Trauma Kit, Tourniquets, Hemostatic Gauze, IV Fluids
+Ankle Sprain;BLS Ambulance, Cold Pack, Compression Bandage, Ankle Splint
+Major Vehicle Accident;ALS Ambulance, Fire Engine, Hydraulic Rescue Tools (Jaws of Life), Traffic Control Unit
+Gas Leak with Explosion Risk;HazMat Unit, Fire Engine, Gas Detectors, Evacuation Perimeter Patrol
+Armed Robbery;Tactical Police Unit, Patrol Cars, Ballistic Shields, K-9 Unit
+Domestic Violence;Police Patrol Unit, Crisis Intervention Officer, BLS Ambulance on Standby
+Burglary / Break-in;Police Patrol Unit, Forensics Kit, K-9 Unit
+Recent Missing Child Report;Police Search Unit, K-9 Tracking Unit, Drone Support, Command Van
+Open/Exposed Bone Fracture;ALS Ambulance, Sterile Trauma Dressings, Traction Splint, Pain Management Kit
+Active Shooter;SWAT Team, Multiple Police Units, Tactical Medics, Armored Rescue Vehicle
+Knee Sprain;BLS Ambulance, Cold Pack, Knee Immobilizer, Elastic Bandage
+Heart Attack;ALS Ambulance, 12-Lead ECG Monitor, Oxygen Tank, Aspirin and Nitroglycerin Kit
+Gunshots Heard (No specific victims seen);Police Patrol Units, Perimeter Sweep Team, Tactical First Aid Kit
+Stalking / Suspect Lurking Outside Window;Police Patrol Unit, Spotlights, Perimeter Search Officers
+Suffocation;ALS Ambulance, Airway Management Kit, Intubation Equipment, High-Flow Oxygen
+Fire in progress;Fire Engine, Ladder Truck, High-Pressure Hoses, Breathing Apparatus (SCBA), Ambulance
+Active Suicidal Attempt;Crisis Negotiation Team, Police Patrol Unit, ALS Ambulance, Rescue Harness
+Child Choking;ALS Ambulance, Pediatric Airway Kit, Magill Forceps, Suction Unit, Oxygen
+Hostage Situation (Active);SWAT Team, Hostage Negotiator, Command Post Vehicle, Tactical EMS
+Severe Head Trauma / Unconscious Victim;ALS Ambulance, Cervical Collar, Spine Board, Airway Kit
+Wrist Sprain;BLS Ambulance, Cold Pack, Wrist Splint, Compression Wrap
