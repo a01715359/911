@@ -3,6 +3,17 @@
 Este proyecto tiene como objetivo consolidar y priorizar llamadas al 911 para organizar los reportes según el tipo de atención que requieren. Simula un sistema de gestión que recibe llamadas de emergencias registradas por su ID, tipo, distancia, prioridad, tiempo de espera y urgencia (que se calcula a partir de la prioridad y el tiempo de espera). El propósito es determinar qué equipo necesita cada emergencia para que sea atendida de la manera correcta (ya que, por ejemplo, un esguince de rodilla o un asalto no necesitan de bomberos, así como un incendio necesita más que solo una patrulla), despachar primero las más críticas y mantener los reportes ordenados y respaldados en archivo.
 
 ---
+## SICT0301: Evalúa los componentes
+
+
+## SICT0302: Toma decisiones
+
+
+## SICT0303: Implementa acciones científicas
+
+
+## SEG0701: Cultura digital
+
 
 ## Elección de Tecnología y Estructuras de Datos
 
