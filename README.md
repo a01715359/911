@@ -33,15 +33,15 @@ Si vemos el programa desde lo que hace el usuario en el menú, cada acción tien
 
 | Acción en el menú | Qué hace internamente | Tiempo |
 | :--- | :--- | :---: |
-| **Carga inicial al abrir** | Lee `equipos.txt` ($O(m)$) y carga `Emergencia.csv` al Heap ($O(n \log n)$). | $O(m + n \log n)$ | 
-| **1. Despachar emergencia** | Saca la raíz del Heap ($O(\log n)$), busca su equipo en la Hash ($O(1)$), libera memoria con `delete` ($O(1)$) y actualiza el CSV ($O(n)$). | $O(n)$ (sin CSV: $O(\log n)$)* |
-| **2. Registrar emergencia** | Revisa que el ID no esté repetido ($O(n)$), la mete al Heap ($O(\log n)$), busca equipo sugerido ($O(1)$) y actualiza el CSV ($O(n)$). | $O(n)$ (sin CSV: $O(\log n)$)|
-| **3. Consultar equipo** | Busca el tipo de emergencia directo en la Tabla Hash. | $O(1)$ promedio |
-| **4. Mostrar reporte ordenado** | Copia las $n$ emergencias del Heap a un vector ($O(n)$), ordena con Merge Sort ($O(n \log n)$) e imprime la tabla ($O(n)$). | $O(n \log n)$ |
+| **Carga inicial al abrir** | Lee `equipos.txt` (O(m)) y carga `Emergencia.csv` al Heap (O(n log n)). | O(m + n log n) | 
+| **1. Despachar emergencia** | Saca la raíz del Heap (O(log n)), busca su equipo en la Hash (O(1)), libera memoria con `delete` (O(1)) y actualiza el CSV (O(n)). | O(n) (sin CSV: O(log n))* |
+| **2. Registrar emergencia** | Revisa que el ID no esté repetido (O(n)), la mete al Heap (O(log n)), busca equipo sugerido (O(1)) y actualiza el CSV (O(n)). | O(n) (sin CSV: O(log n))|
+| **3. Consultar equipo** | Busca el tipo de emergencia directo en la Tabla Hash. | O(1) promedio |
+| **4. Mostrar reporte ordenado** | Copia las n emergencias del Heap a un vector (O(n)), ordena con Merge Sort (O(n log n)) e imprime la tabla (O(n)). | O(n log n) |
 | **5. Salir del programa** | Corre el destructor `~MaxHeap911()` y libera con `delete` las emergencias que quedaron pendientes. | $O(n)$ |
 
 ### 4. Complejidad final del programa
-* **Complejidad temporal final:** **$O(m + n \log n)$** en la carga inicial y **$O(n \log n)$** por ciclo de operación en el peor caso (cuando se genera un reporte ordenado con Merge Sort). Las operaciones diarias de despachar y registrar una llamada toman $O(\log n)$ en las estructuras de memoria, pero quedan acotadas a $O(n)$ porque el programa respalda los cambios en el CSV en cada movimiento.
+* **Complejidad temporal final:** **O(m + n log n)** en la carga inicial y **$O(n log n)$** por ciclo de operación en el peor caso (cuando se genera un reporte ordenado con Merge Sort). Las operaciones diarias de despachar y registrar una llamada toman O(log n) en las estructuras de memoria, pero quedan acotadas a O(n) porque el programa respalda los cambios en el CSV en cada movimiento.
 
 ---
 
