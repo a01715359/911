@@ -45,7 +45,7 @@ Si vemos el programa desde lo que hace el usuario en el menú, cada acción tien
 
 ---
 
-## Manejo de Archivos y Persistencia
+## Manejo de Archivos
 
 Para que los cambios no se pierdan al cerrar la terminal, el programa trabaja con dos archivos en la misma carpeta del ejecutable:
 1. **`equipos.txt`:** Guarda el catálogo de atención separado por punto y coma (`TipoEmergencia;EquipoAsignado`). Si al registrar una llamada el usuario escribe un tipo de emergencia que no está en este archivo, el sistema no rechaza la llamada: le asigna automáticamente `"Unidad medica estandar"` como respaldo.
