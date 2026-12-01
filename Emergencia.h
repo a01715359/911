@@ -10,7 +10,6 @@
  * Clase Emergencia
  * Representa una Emergencia con id, tipo, prioridad, tiempo
  * de espera y distancia.
- *
  */
 
 #ifndef EMERGENCIA_H
@@ -26,7 +25,7 @@ class Emergencia {
     int waitTime;               // Tiempo que lleva la emergencia 
                                 // esperando a que le asignen 
                                 // ambulancia
-    double distance;            // Distancia desde el hospital 
+    float distance;             // Distancia desde el hospital 
                                 // al punto de Emergenicas
 
    public:
@@ -44,7 +43,7 @@ class Emergencia {
           type(""),
           priority(0),
           waitTime(0),
-          distance(0.0) {};
+          distance(0.0) {}
 
     /**
      * Constructor con parámetros.
@@ -58,7 +57,7 @@ class Emergencia {
      * @param d Distancia. 
      * @return Objeto Emergencia con valores asignados.
      */
- Emergencia(std::string i, std::string t, int p, int w, double d)
+ Emergencia(std::string i, std::string t, int p, int w, float d)
         : id(i),
           type(t),
           priority(p),
@@ -118,7 +117,7 @@ class Emergencia {
      * @param
      * @return distance.
      */
-    double getDistance() const;
+    float getDistance() const;
 };
 
 // Implementaciones de los métodos
@@ -139,7 +138,7 @@ int Emergencia::getWaitTime() const {
     return waitTime;
 }
 
-double Emergencia::getDistance() const {
+float Emergencia::getDistance() const {
     return distance;
 }
 
