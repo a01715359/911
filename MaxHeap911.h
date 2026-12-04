@@ -2,7 +2,7 @@
 * Proyecto 
 * Rashell Aleck Jiménez Almánzar
 * A01715359
-8 28/11/2026
+* 28/11/2026
 */
 
 /*
