@@ -9,28 +9,10 @@ Este proyecto tiene como objetivo consolidar y priorizar llamadas al 911 para or
 ### 1. Algoritmo de ordenamiento (`MergeSort911`)
 Merge Sort siempre es O(n log n) y esto es una ventaja porque no importa si es el peor caso (donde los datos vienen en orden completamente inverso al deseado), caso promedio (donde las emergencias llegan en orden aleatorio), o el mejor caso (donde los datos ya vienen ordenados como se desea): garantizamos que siempre será O(n log n), lo que significa que el tiempo de ejecución siempre será predecible sin importar cómo entren los reportes. A diferencia de otros sorts, como Quicksort, donde en el peor de los casos cae a O(n^2), Merge Sort asegura siempre la misma complejidad. Sí ocupa más espacio que otros algoritmos porque usa un vector auxiliar de tamaño O(n), pero como para este proyecto no se maneja una cantidad masiva de datos, realmente no afecta el rendimiento.
 
-| Acción / Método | Complejidad temporal |
-| :--- | :--- |
-| **`ordenarReporte`** (Ordenamiento completo) | O(n log n) | 
-| **`mergeSplit`** (División de la lista) | O(log n) niveles | 
-| **`mergeArray` y `copyArray`** (Unión y copia) | O(n) por nivel |
-
 ### 2. Demás componentes del programa
 * **`MaxHeap911`:** Tanto insertar una emergencia (`add`) como sacar la más urgente (`remove` + `heapify`) tienen complejidad O(log n) en el peor caso. Consultar cuántas emergencias hay (`getCount`) y acceder a una posición (`getAt`) toman O(1).
 
-| Acción / Método | Complejidad temporal |
-| :--- | :--- |
-| **`add`** (Registrar emergencia) | Mejor caso: O(1)<br>Peor caso: O(log n) | 
-| **`remove`** (Despachar más urgente) | O(log n) | 
-| **`getAt`** (Consultar sin extraer) | O(1) | 
-
 * **`HashTable911`:** Guardar un equipo (`put`) y consultarlo (`contains`, `get`) toman O(1) en caso promedio gracias a la función hash. En un peor caso teórico donde todas las claves cayeran en el mismo índice sería O(n), pero usando un tamaño primo (en este caso 59) se mantiene constante, ya que como un número primo solo se divide entre sí mismo y el 1, habrá un número de residuos más amplio, lo que hará que quede mejor distribuido por todas las casillas, evitando así muchas colisiones.
-
-| Acción / Método | Complejidad temporal | 
-| :--- | :--- |
-| **`put`** (Insertar o actualizar) | Promedio: O(1)<br>Peor caso: O(n) | 
-| **`get` y `contains`** (Consultar equipo) | Promedio: O(1)<br>Peor caso: O(n) | 
-| **`clear` y `toString`** (Limpiar y mostrar) | O(n) | 
 
 * **Lectura y escritura de archivos:** Cargar `equipos911.txt` toma O(n) porque lee línea por línea e inserta en la Tabla Hash en O(1). Cargar `Emergencia.csv` toma O(n log n) porque lee n emergencias y cada una se inserta en el Heap en O(log n). Por otro lado, guardar cambios con `saveCSV()` toma O(n) porque recorre las n emergencias activas del Heap para reescribir el archivo.
 
@@ -107,10 +89,11 @@ Elegí las herramientas que se usaron en el proyecto porque se adaptan justo a l
 
 El programa funciona correctamente en condiciones normales, pero hay algunos casos donde puede fallar o comportarse distinto si los datos no se ingresan como se espera:
 
-- **Validación de entrada en consola:** El usuario siempre debe poner el tipo de dato indicado en cada campo (enteros o decimales en opciones de menú, prioridad, tiempo de espera y distancia). Si se escribe texto por error, la lectura de consola (`cin`) puede fallar y trabar las siguientes preguntas, ya que se mantuvo una lectura sencilla sin manejo avanzado de errores.
+- **Validación de entrada en consola:** El usuario siempre debe poner el tipo de dato indicado en cada campo (enteros o decimales en opciones de menú, prioridad, tiempo de espera y distancia). Si se escribe texto por error, la lectura de consola (`cin`) puede fallar y trabar las siguientes preguntas, ya que se mantuvo una lectura sencilla sin manejo avanzado de errores. No solo es asegurarse del tipo de dato, sino de la información ingresada como tal. Si, por ejemplo, en prioridad uno ingresa '7', el programa no tronará, pero lo tomará como válido cuando la prioridad debe ser entre números del 1 al 5.
 - **Errores en los archivos de entrada:** Se asume que los archivos de datos tienen sus columnas completas, sin comas extra dentro de los textos y con números válidos donde corresponde. Si el archivo está mal escrito, el programa puede fallar al cargarlo.
 - **Límite de espacio:** Tanto el Max-Heap como la tabla hash tienen un tamaño fijo. Si llegan a llenarse, ya no aceptan más registros nuevos.
 - **Búsquedas exactas en la tabla hash:** Al consultar equipo, la palabra debe escribirse exactamente igual a como está guardada, respetando mayúsculas, minúsculas, acentos y espacios.
+- 
 
 ---
 
