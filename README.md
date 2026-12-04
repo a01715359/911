@@ -37,7 +37,7 @@ Merge Sort siempre es O(n log n) y esto es una ventaja porque no importa si es e
 --- 
 
 ## SICT0302: Toma decisiones
-Para no estar duplicando información, se diseñó un controlador central (`CentroDespacho`) que coordina tres estructuras distintas, cada una pensada para resolver una parte específica del problema:
+Se diseñó un controlador central (`CentroDespacho`) que coordina tres estructuras distintas, cada una pensada para resolver una parte específica del problema:
 
 * **Max-Heap (`MaxHeap911`):** Se escogió una cola de prioridad porque en un centro 911 no se pueden atender las llamadas conforme van llegando (FIFO); si entra un incendio o un paro cardíaco, tiene que pasar antes que un incidente menor. Con el Max-Heap podemos sacar la emergencia más urgente en O(log n) y consultar cuál sigue en O(1) sin tener que reordenar todo cada vez que llega una llamada. Además, el Heap guarda apuntadores (`Emergencia*`) manejados con memoria dinámica (`new` y `delete`), así que cuando los elementos cambian de posición solo se mueven direcciones de memoria y no se copian objetos completos.
 * **Tabla Hash (`HashTable911`):** Se usó para relacionar cada tipo de emergencia con el equipo que necesita (cargado desde `equipos911.txt`). En lugar de recorrer toda una lista buscando qué unidad le toca a cada incidente, la Tabla Hash encuentra el equipo correspondiente en tiempo constante O(1) en promedio. 
