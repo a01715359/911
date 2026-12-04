@@ -26,7 +26,7 @@ class Emergencia {
                                 // esperando a que le asignen 
                                 // ambulancia
     float distance;             // Distancia desde el hospital 
-                                // al punto de Emergenicas
+                                // al punto de Emergencias
 
    public:
     /**
@@ -57,7 +57,7 @@ class Emergencia {
      * @param d Distancia. 
      * @return Objeto Emergencia con valores asignados.
      */
- Emergencia(std::string i, std::string t, int p, int w, float d)
+    Emergencia(std::string i, std::string t, int p, int w, float d)
         : id(i),
           type(t),
           priority(p),
@@ -101,8 +101,7 @@ class Emergencia {
     int getWaitTime() const;
 
     /**
-     * Calcula el nivel de urgencia.
-     *
+     * Calcula el nivel de urgencia 
      * Utilizando la prioridad y el tiempo de espera.
      *
      * @param
